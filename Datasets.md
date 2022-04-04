@@ -51,7 +51,6 @@ https://cmsweb.cern.ch/das/request?input=%2FST_tWll_5f_LO_13TeV-MadGraph-pythia8
 /TTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8/daebi-TTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER<br>
 https://cmsweb.cern.ch/das/request?input=%2FTTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8%2Fdaebi-TTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03
 
-**NOT FINISHED NEEDS RESUBMIT**<br>
 /TTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8/daebi-TTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER<br>
 https://cmsweb.cern.ch/das/request?input=%2FTTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8%2Fdaebi-TTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03
 
