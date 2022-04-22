@@ -8,267 +8,411 @@ MiniAOD Datasets taken from https://gitlab.cern.ch/cms-hh-bbww/cms-hh-to-bbww/-/
 
 ### **GluGluToRadionToHHTo2B2VTo2L2Nu**<br>
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03
 )
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-750_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-750_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-750_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-750_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-750_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-750_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-750_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-750_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 ### **GluGluToBulkGravitonToHHTo2B2VTo2L2Nu**<br>
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-270_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-300_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-350_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-400_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-450_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-500_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-550_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu/crab_GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2 <br>
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-600_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-650_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-700_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-700_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-700_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-700_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-700_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-700_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-700_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-700_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-800_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-900_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2/daebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToBulkGravitonToHHTo2B2VTo2L2Nu_M-1000_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 ### **GluGluToRadionToHHTo2B2Tau**<br>
 
-/GluGluToRadionToHHTo2B2Tau_M-250_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-250_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-250_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-250_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-260_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-260_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-260_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-260_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-270_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-270_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-270_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-270_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-280_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-280_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-280_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-280_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-280_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-280_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-280_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-280_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-300_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-300_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-300_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-300_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-320_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-320_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-320_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-320_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-320_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-320_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-320_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-320_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-340_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-340_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-340_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-340_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-340_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-340_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-340_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-340_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-350_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-350_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-350_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-350_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToRadionToHHTo2B2Tau/crab_GluGluToRadionToHHTo2B2Tau_M-400_narrow_13TeV-madgraph<br>
-/GluGluToRadionToHHTo2B2Tau_M-400_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-400_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-400_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-400_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-450_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-450_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-450_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-450_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-500_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-500_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-500_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-500_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-550_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-550_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-550_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-550_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToRadionToHHTo2B2Tau/crab_GluGluToRadionToHHTo2B2Tau_M-600_narrow_13TeV-madgraph<br>
-/GluGluToRadionToHHTo2B2Tau_M-600_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-600_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-600_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-600_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-650_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-650_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-650_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-650_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-800_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-800_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-800_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-800_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToRadionToHHTo2B2Tau/crab_GluGluToRadionToHHTo2B2Tau_M-900_narrow_13TeV-madgraph<br>
-/GluGluToRadionToHHTo2B2Tau_M-900_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-900_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-900_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-900_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-900_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2Tau_M-900_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-900_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-900_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToRadionToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToRadionToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 ### **GluGluToBulkGravitonToHHTo2B2Tau**<br>
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-250_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-250_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-250_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-250_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-260_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-260_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-260_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-260_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-270_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-270_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-270_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-270_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-280_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-280_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-280_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-280_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-280_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-280_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-280_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-280_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-300_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-300_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-300_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-300_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-320_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-320_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-320_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-320_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-320_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-320_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-320_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-320_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-340_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-340_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-340_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-340_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-340_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-340_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-340_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-340_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-350_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-350_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-350_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-350_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-400_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-400_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-400_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-400_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonToHHTo2B2Tau/crab_GluGluToBulkGravitonToHHTo2B2Tau_M-450_narrow_13TeV-madgraph<br>
-/GluGluToBulkGravitonToHHTo2B2Tau_M-450_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-450_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-450_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-450_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-500_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-500_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-500_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-500_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-550_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-550_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-550_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-550_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-600_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-600_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-600_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-600_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-650_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-650_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-650_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-650_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonToHHTo2B2Tau/crab_GluGluToBulkGravitonToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8<br>
-/GluGluToBulkGravitonToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-700_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-750_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-750_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-750_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-750_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-750_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-750_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-750_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-750_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-800_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-800_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-800_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-800_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-850_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-900_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1250_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-1750_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-2000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-2500_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToBulkGravitonToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToBulkGravitonToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToBulkGravitonToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToBulkGravitonToHHTo2B2Tau_M-3000_narrow_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 ### **GluGluToRadionToHHTo2B2WToLNu2J**<br>
 
-/GluGluToRadionToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-check status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToRadionToHHTo2B2WToLNu2J/crab_GluGluToRadionToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph<br>
-/GluGluToRadionToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-check status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToRadionToHHTo2B2WToLNu2J/crab_GluGluToRadionToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph<br>
+/GluGluToRadionToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToRadionToHHTo2B2WToLNu2J/crab_GluGluToRadionToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph<br>
-/GluGluToRadionToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/GluGluToRadionToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/GluGluToRadionToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 ### **GluGluToRadionToHHTo2B2VToLNu2J**<br>
 
+/GluGluToRadionToHHTo2B2VToLNu2J_M-650_narrow_13TeV-madgraph/daebi-GluGluToRadionToHHTo2B2VToLNu2J_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VToLNu2J_M-650_narrow_13TeV-madgraph%2Fdaebi-GluGluToRadionToHHTo2B2VToLNu2J_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
 ### **GluGluToBulkGravitonToHHTo2B2WToLNu2J**<br>
 
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
+***NOT FINISHED***<br>
+crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonToHHTo2B2WToLNu2J/crab_GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph<br>
+
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+***NOT FINISHED***<br>
+crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonToHHTo2B2WToLNu2J/crab_GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph
+
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-450_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-500_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+***NOT FINISHED***<br>
+crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonToHHTo2B2WToLNu2J/crab_GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph<br>
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+***NOT FINISHED***<br>
+crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonToHHTo2B2WToLNu2J/crab_GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-650_narrow_13TeV-madgraph<br>
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-650_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-650_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-700_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-800_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-900_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-1000_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 ## Background<br>
 
 ### **DYJetsToLL**<br>
 
-/DYJetsToLL_M-10to50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/daebi-DYJetsToLL_M-10to50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8-d4510903986da5264c4be6de317f4105/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FDYJetsToLL_M-10to50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8%2Fdaebi-DYJetsToLL_M-10to50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8-d4510903986da5264c4be6de317f4105%2FUSER&instance=prod%2Fphys03)
+/DYJetsToLL_M-10to50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/daebi-DYJetsToLL_M-10to50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8-d4510903986da5264c4be6de317f4105/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FDYJetsToLL_M-10to50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8%2Fdaebi-DYJetsToLL_M-10to50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8-d4510903986da5264c4be6de317f4105%2FUSER&instance=prod%2Fphys03)
 
-/DYJetsToLL_M-50_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8/daebi-DYJetsToLL_M-50_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FDYJetsToLL_M-50_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8%2Fdaebi-DYJetsToLL_M-50_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105%2FUSER&instance=prod%2Fphys03)
+/DYJetsToLL_M-50_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8/daebi-DYJetsToLL_M-50_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FDYJetsToLL_M-50_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8%2Fdaebi-DYJetsToLL_M-50_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105%2FUSER&instance=prod%2Fphys03)
 
 ### **DYToLL**<br>
-/DYToLL_0J_13TeV-amcatnloFXFX-pythia8/daebi-DYToLL_0J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FDYToLL_0J_13TeV-amcatnloFXFX-pythia8%2Fdaebi-DYToLL_0J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105%2FUSER&instance=prod%2Fphys03)
+/DYToLL_0J_13TeV-amcatnloFXFX-pythia8/daebi-DYToLL_0J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FDYToLL_0J_13TeV-amcatnloFXFX-pythia8%2Fdaebi-DYToLL_0J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105%2FUSER&instance=prod%2Fphys03)
 
-/DYToLL_1J_13TeV-amcatnloFXFX-pythia8/daebi-DYToLL_1J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FDYToLL_1J_13TeV-amcatnloFXFX-pythia8%2Fdaebi-DYToLL_1J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105%2FUSER&instance=prod%2Fphys03)
+/DYToLL_1J_13TeV-amcatnloFXFX-pythia8/daebi-DYToLL_1J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FDYToLL_1J_13TeV-amcatnloFXFX-pythia8%2Fdaebi-DYToLL_1J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105%2FUSER&instance=prod%2Fphys03)
 
-/DYToLL_2J_13TeV-amcatnloFXFX-pythia8/daebi-DYToLL_2J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FDYToLL_2J_13TeV-amcatnloFXFX-pythia8%2Fdaebi-DYToLL_2J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105%2FUSER&instance=prod%2Fphys03)
+/DYToLL_2J_13TeV-amcatnloFXFX-pythia8/daebi-DYToLL_2J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FDYToLL_2J_13TeV-amcatnloFXFX-pythia8%2Fdaebi-DYToLL_2J_13TeV-amcatnloFXFX-pythia8-d4510903986da5264c4be6de317f4105%2FUSER&instance=prod%2Fphys03)
 
 ### **sT**<br>
 
-/ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/daebi-ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1%2Fdaebi-ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/daebi-ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1%2Fdaebi-ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/ST_s-channel_4f_leptonDecays_13TeV_PSweights-amcatnlo-pythia8/daebi-ST_s-channel_4f_leptonDecays_13TeV_PSweights-amcatnlo-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FST_s-channel_4f_leptonDecays_13TeV_PSweights-amcatnlo-pythia8%2Fdaebi-ST_s-channel_4f_leptonDecays_13TeV_PSweights-amcatnlo-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/ST_s-channel_4f_leptonDecays_13TeV_PSweights-amcatnlo-pythia8/daebi-ST_s-channel_4f_leptonDecays_13TeV_PSweights-amcatnlo-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FST_s-channel_4f_leptonDecays_13TeV_PSweights-amcatnlo-pythia8%2Fdaebi-ST_s-channel_4f_leptonDecays_13TeV_PSweights-amcatnlo-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/ST_t-channel_antitop_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1/daebi-ST_t-channel_antitop_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FST_t-channel_antitop_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1%2Fdaebi-ST_t-channel_antitop_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/ST_t-channel_antitop_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1/daebi-ST_t-channel_antitop_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FST_t-channel_antitop_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1%2Fdaebi-ST_t-channel_antitop_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/ST_t-channel_antitop_4f_inclusiveDecays_13TeV_PSweights-powhegV2-madspin/daebi-ST_t-channel_antitop_4f_inclusiveDecays_13TeV_PSweights-powhegV2-madspin-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FST_t-channel_antitop_4f_inclusiveDecays_13TeV_PSweights-powhegV2-madspin%2Fdaebi-ST_t-channel_antitop_4f_inclusiveDecays_13TeV_PSweights-powhegV2-madspin-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/ST_t-channel_antitop_4f_inclusiveDecays_13TeV_PSweights-powhegV2-madspin/daebi-ST_t-channel_antitop_4f_inclusiveDecays_13TeV_PSweights-powhegV2-madspin-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FST_t-channel_antitop_4f_inclusiveDecays_13TeV_PSweights-powhegV2-madspin%2Fdaebi-ST_t-channel_antitop_4f_inclusiveDecays_13TeV_PSweights-powhegV2-madspin-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/ST_t-channel_top_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1/daebi-ST_t-channel_top_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FST_t-channel_top_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1%2Fdaebi-ST_t-channel_top_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/ST_t-channel_top_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1/daebi-ST_t-channel_top_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FST_t-channel_top_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1%2Fdaebi-ST_t-channel_top_4f_inclusiveDecays_13TeV-powhegV2-madspin-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/ST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/daebi-ST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1%2Fdaebi-ST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/ST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/daebi-ST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1%2Fdaebi-ST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/ST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/daebi-ST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1%2Fdaebi-ST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/ST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/daebi-ST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1%2Fdaebi-ST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/ST_tWll_5f_LO_13TeV-MadGraph-pythia8/daebi-ST_tWll_5f_LO_13TeV-MadGraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FST_tWll_5f_LO_13TeV-MadGraph-pythia8%2Fdaebi-ST_tWll_5f_LO_13TeV-MadGraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/ST_tWll_5f_LO_13TeV-MadGraph-pythia8/daebi-ST_tWll_5f_LO_13TeV-MadGraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FST_tWll_5f_LO_13TeV-MadGraph-pythia8%2Fdaebi-ST_tWll_5f_LO_13TeV-MadGraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 ### **TT**<br>
 
-/TTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8/daebi-TTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FTTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8%2Fdaebi-TTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/TTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8/daebi-TTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FTTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8%2Fdaebi-TTTo2L2Nu_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/TTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8/daebi-TTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FTTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8%2Fdaebi-TTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/TTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8/daebi-TTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FTTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8%2Fdaebi-TTToHadronic_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-/TTToSemiLeptonic_TuneCP5_PSweights_13TeV-powheg-pythia8/daebi-TTToSemiLeptonic_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER [DAS](https://cmsweb.cern.ch/das/request?input=%2FTTToSemiLeptonic_TuneCP5_PSweights_13TeV-powheg-pythia8%2Fdaebi-TTToSemiLeptonic_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+/TTToSemiLeptonic_TuneCP5_PSweights_13TeV-powheg-pythia8/daebi-TTToSemiLeptonic_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FTTToSemiLeptonic_TuneCP5_PSweights_13TeV-powheg-pythia8%2Fdaebi-TTToSemiLeptonic_TuneCP5_PSweights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 
