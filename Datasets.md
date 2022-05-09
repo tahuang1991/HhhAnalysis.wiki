@@ -312,8 +312,8 @@ MiniAOD Datasets taken from https://gitlab.cern.ch/cms-hh-bbww/cms-hh-to-bbww/-/
 /GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-250_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonToHHTo2B2WToLNu2J/crab_GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph<br>
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-260_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 /GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-270_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
@@ -321,8 +321,8 @@ crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonT
 /GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-300_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonToHHTo2B2WToLNu2J/crab_GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph
+/GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-350_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 /GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-400_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
@@ -336,13 +336,9 @@ crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonT
 /GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-550_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonToHHTo2B2WToLNu2J/crab_GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph<br>
 /GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-600_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***<br>
-crab status /eos/home-d/daebi/HHbbWW_crabfiles_pubfix/2016/GluGluToBulkGravitonToHHTo2B2WToLNu2J/crab_GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-650_narrow_13TeV-madgraph<br>
 /GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-650_narrow_13TeV-madgraph/daebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToBulkGravitonToHHTo2B2WToLNu2J_M-650_narrow_13TeV-madgraph%2Fdaebi-GluGluToBulkGravitonToHHTo2B2WToLNu2J_M-650_narrow_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
