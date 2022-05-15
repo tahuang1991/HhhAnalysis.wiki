@@ -359,19 +359,89 @@ MiniAOD Datasets taken from https://gitlab.cern.ch/cms-hh-bbww/cms-hh-to-bbww/-/
 
 ### **GluGluHToBB**<br>
 
+/GluGluHToBB_M125_13TeV_amcatnloFXFX_pythia8/daebi-GluGluHToBB_M125_13TeV_amcatnloFXFX_pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluHToBB_M125_13TeV_amcatnloFXFX_pythia8%2Fdaebi-GluGluHToBB_M125_13TeV_amcatnloFXFX_pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
 ### **GluGluHToGG**<br>
 
 ### **GluGluHToMuMu**<br>
 
 ### **GluGluHToTauTau**<br>
 
+/GluGluHToTauTau_M125_13TeV_powheg_pythia8/daebi-GluGluHToTauTau_M125_13TeV_powheg_pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluHToTauTau_M125_13TeV_powheg_pythia8%2Fdaebi-GluGluHToTauTau_M125_13TeV_powheg_pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
 ### **GluGluHToWWTo2L2Nu**<br>
+
+/GluGluHToWWTo2L2Nu_M125_13TeV_powheg_JHUgen_pythia8/daebi-GluGluHToWWTo2L2Nu_M125_13TeV_powheg_JHUgen_pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluHToWWTo2L2Nu_M125_13TeV_powheg_JHUgen_pythia8%2Fdaebi-GluGluHToWWTo2L2Nu_M125_13TeV_powheg_JHUgen_pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 ### **GluGluHToWWToLNuQQ**<br>
 
+/GluGluHToWWToLNuQQ_M125_13TeV_powheg_JHUGenV628_pythia8/daebi-GluGluHToWWToLNuQQ_M125_13TeV_powheg_JHUGenV628_pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluHToWWToLNuQQ_M125_13TeV_powheg_JHUGenV628_pythia8%2Fdaebi-GluGluHToWWToLNuQQ_M125_13TeV_powheg_JHUGenV628_pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
 ### **GGluGluHToZZTo4L**<br>
 
+/GluGluHToZZTo4L_M125_13TeV_powheg2_JHUgenV6_pythia8/daebi-GluGluHToZZTo4L_M125_13TeV_powheg2_JHUgenV6_pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluHToZZTo4L_M125_13TeV_powheg2_JHUgenV6_pythia8%2Fdaebi-GluGluHToZZTo4L_M125_13TeV_powheg2_JHUgenV6_pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
 ### **GluGluToHHTo2B2Tau**<br>
+
+/GluGluToHHTo2B2Tau_node_1_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToHHTo2B2Tau_node_1_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_1_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_1_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToHHTo2B2Tau_node_2_13TeV-madgraph/daebi-GluGluToHHTo2B2Tau_node_2_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_2_13TeV-madgraph%2Fdaebi-GluGluToHHTo2B2Tau_node_2_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToHHTo2B2Tau_node_3_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToHHTo2B2Tau_node_3_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_3_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_3_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToHHTo2B2Tau_node_4_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToHHTo2B2Tau_node_4_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_4_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_4_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+
+***Node 5 submit problem***
+
+/GluGluToHHTo2B2Tau_node_6_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToHHTo2B2Tau_node_6_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_6_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_6_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToHHTo2B2Tau_node_7_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToHHTo2B2Tau_node_7_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_7_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_7_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+***NOT FINISHED***
+/GluGluToHHTo2B2Tau_node_8_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToHHTo2B2Tau_node_8_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_8_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_8_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToHHTo2B2Tau_node_9_13TeV-madgraph/daebi-GluGluToHHTo2B2Tau_node_9_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_9_13TeV-madgraph%2Fdaebi-GluGluToHHTo2B2Tau_node_9_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToHHTo2B2Tau_node_10_13TeV-madgraph/daebi-GluGluToHHTo2B2Tau_node_10_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_10_13TeV-madgraph%2Fdaebi-GluGluToHHTo2B2Tau_node_10_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+***Node 11 submit fail***
+
+/GluGluToHHTo2B2Tau_node_12_13TeV-madgraph/daebi-GluGluToHHTo2B2Tau_node_12_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_12_13TeV-madgraph%2Fdaebi-GluGluToHHTo2B2Tau_node_12_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToHHTo2B2Tau_node_13_13TeV-madgraph/daebi-GluGluToHHTo2B2Tau_node_13_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_13_13TeV-madgraph%2Fdaebi-GluGluToHHTo2B2Tau_node_13_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToHHTo2B2Tau_node_SM_13TeV-madgraph/daebi-GluGluToHHTo2B2Tau_node_SM_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_SM_13TeV-madgraph%2Fdaebi-GluGluToHHTo2B2Tau_node_SM_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToHHTo2B2Tau_node_cHHH0_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8/daebi-GluGluToHHTo2B2Tau_node_cHHH0_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_cHHH0_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_cHHH0_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToHHTo2B2Tau_node_cHHH1_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8/daebi-GluGluToHHTo2B2Tau_node_cHHH1_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_cHHH1_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_cHHH1_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+***NOT FINISHED YET***
+/GluGluToHHTo2B2Tau_node_cHHH2p45_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8/daebi-GluGluToHHTo2B2Tau_node_cHHH2p45_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER<br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_cHHH2p45_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_cHHH2p45_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
+/GluGluToHHTo2B2Tau_node_cHHH5_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8/daebi-GluGluToHHTo2B2Tau_node_cHHH5_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_cHHH5_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_cHHH5_TuneCUETP8M1_PSWeights_13TeV-powheg-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 ### **GluGluToHHTo2B2VLNu2J**<br>
 
