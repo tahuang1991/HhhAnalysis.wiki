@@ -364,7 +364,13 @@ MiniAOD Datasets taken from https://gitlab.cern.ch/cms-hh-bbww/cms-hh-to-bbww/-/
 
 ### **GluGluHToGG**<br>
 
+/GluGluHToGG_M125_13TeV_amcatnloFXFX_pythia8/daebi-GluGluHToGG_M125_13TeV_amcatnloFXFX_pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluHToGG_M125_13TeV_amcatnloFXFX_pythia8%2Fdaebi-GluGluHToGG_M125_13TeV_amcatnloFXFX_pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
+
 ### **GluGluHToMuMu**<br>
+
+/GluGluHToMuMu_M-125_TuneCP5_PSweights_13TeV_powheg_pythia8/daebi-GluGluHToMuMu_M-125_TuneCP5_PSweights_13TeV_powheg_pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluHToMuMu_M-125_TuneCP5_PSweights_13TeV_powheg_pythia8%2Fdaebi-GluGluHToMuMu_M-125_TuneCP5_PSweights_13TeV_powheg_pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 ### **GluGluHToTauTau**<br>
 
@@ -401,7 +407,9 @@ MiniAOD Datasets taken from https://gitlab.cern.ch/cms-hh-bbww/cms-hh-to-bbww/-/
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_4_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_4_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 
-***Node 5 submit problem***
+***NOT FINISHED*** <br>
+/GluGluToHHTo2B2Tau_node_5_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToHHTo2B2Tau_node_5_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_5_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_5_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 /GluGluToHHTo2B2Tau_node_6_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToHHTo2B2Tau_node_6_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_6_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_6_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
@@ -409,7 +417,6 @@ MiniAOD Datasets taken from https://gitlab.cern.ch/cms-hh-bbww/cms-hh-to-bbww/-/
 /GluGluToHHTo2B2Tau_node_7_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToHHTo2B2Tau_node_7_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_7_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_7_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***NOT FINISHED***
 /GluGluToHHTo2B2Tau_node_8_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8/daebi-GluGluToHHTo2B2Tau_node_8_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_8_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8%2Fdaebi-GluGluToHHTo2B2Tau_node_8_TuneCUETP8M1_PSWeights_13TeV-madgraph-pythia8-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
@@ -419,7 +426,8 @@ MiniAOD Datasets taken from https://gitlab.cern.ch/cms-hh-bbww/cms-hh-to-bbww/-/
 /GluGluToHHTo2B2Tau_node_10_13TeV-madgraph/daebi-GluGluToHHTo2B2Tau_node_10_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_10_13TeV-madgraph%2Fdaebi-GluGluToHHTo2B2Tau_node_10_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
-***Node 11 submit fail***
+/GluGluToHHTo2B2Tau_node_11_13TeV-madgraph/daebi-GluGluToHHTo2B2Tau_node_11_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
+[DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_11_13TeV-madgraph%2Fdaebi-GluGluToHHTo2B2Tau_node_11_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
 
 /GluGluToHHTo2B2Tau_node_12_13TeV-madgraph/daebi-GluGluToHHTo2B2Tau_node_12_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33/USER <br>
 [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2Tau_node_12_13TeV-madgraph%2Fdaebi-GluGluToHHTo2B2Tau_node_12_13TeV-madgraph-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03)
