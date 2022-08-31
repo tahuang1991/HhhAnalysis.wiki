@@ -9,5 +9,7 @@ Choose which file to download, copy the full filename
 
 Use command 'xrdcp root://cmsxrootd.fnal.gov/{filename} .'
 
+If you are working in the US, it is best to use cmsxrootd.fnal.gov, while in Europe and Asia, it is best to use xrootd-cms.infn.it. There is also a "global redirector" at cms-xrd-global.cern.ch which will query all locations.
+
 <img width="739" alt="Screen Shot 2022-04-18 at 16 53 27" src="https://user-images.githubusercontent.com/45836403/163884185-a012c9e8-6351-430e-b174-c85d7e2c382c.png">
 
