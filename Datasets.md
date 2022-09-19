@@ -7,9 +7,11 @@ MiniAOD Datasets taken from https://gitlab.cern.ch/cms-hh-bbww/cms-hh-to-bbww/-/
 ## Resonant Signal<br>
 
 ### **GluGluToHHTo2B2VTo2L2Nu**<br>
+
+
 | Directory | DAS Link |
 | :---      | ---:     |
-| /GluGluToHHTo2B2VTo2L2Nu_node_cHHH5_TuneCP5_PSWeights_13TeV-powheg-pythia8/abolshov-GluGluToHHTo2B2VTo2L2Nu_node_cHHH5_TuneCP5_PSWeights_13TeV-powheg-pythia8-00000000000000000000000000000000/USER | [DAS] (https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2VTo2L2Nu_node_cHHH5_TuneCP5_PSWeights_13TeV-powheg-pythia8%2Fabolshov-GluGluToHHTo2B2VTo2L2Nu_node_cHHH5_TuneCP5_PSWeights_13TeV-powheg-pythia8-00000000000000000000000000000000%2FUSER&instance=prod%2Fphys03) |
+| /GluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2/daebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33/USER | [DAS](https://cmsweb.cern.ch/das/request?input=%2FGluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2%2Fdaebi-GluGluToRadionToHHTo2B2VTo2L2Nu_M-260_narrow_13TeV-madgraph-v2-a210b36187e972f780de8bfcafa24c33%2FUSER&instance=prod%2Fphys03) |
 
 
 
