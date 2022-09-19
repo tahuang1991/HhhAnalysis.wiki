@@ -2,6 +2,16 @@ DAS Published NanoAOD Datasets
 
 MiniAOD Datasets taken from https://gitlab.cern.ch/cms-hh-bbww/cms-hh-to-bbww/-/blob/master/Legacy/datasets.md
 
+# 2018<br>
+
+## Resonant Signal<br>
+
+### **GluGluToHHTo2B2VTo2L2Nu**<br>
+
+| /GluGluToHHTo2B2VTo2L2Nu_node_cHHH5_TuneCP5_PSWeights_13TeV-powheg-pythia8/abolshov-GluGluToHHTo2B2VTo2L2Nu_node_cHHH5_TuneCP5_PSWeights_13TeV-powheg-pythia8-00000000000000000000000000000000/USER | https://cmsweb.cern.ch/das/request?input=%2FGluGluToHHTo2B2VTo2L2Nu_node_cHHH5_TuneCP5_PSWeights_13TeV-powheg-pythia8%2Fabolshov-GluGluToHHTo2B2VTo2L2Nu_node_cHHH5_TuneCP5_PSWeights_13TeV-powheg-pythia8-00000000000000000000000000000000%2FUSER&instance=prod%2Fphys03 |
+
+
+
 # 2016<br>
 
 ## Resonant Signal<br>
