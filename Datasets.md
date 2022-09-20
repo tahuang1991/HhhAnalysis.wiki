@@ -34,7 +34,7 @@ MiniAOD Datasets taken from https://gitlab.cern.ch/cms-hh-bbww/cms-hh-to-bbww/-/
 
 ## Resonant Signal<br>
 
-### **GluGluToRadionToHHTo2B2VTo2L2Nu**<br>
+### **GluGluToRadionToHHTo2BLNu2J_M**<br>
 
 | Directory | DAS Link |
 | :---      | ---:     |
