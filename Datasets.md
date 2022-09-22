@@ -4,7 +4,7 @@ MiniAOD Datasets taken from https://gitlab.cern.ch/cms-hh-bbww/cms-hh-to-bbww/-/
 
 # 2018<br>
 
-## Resonant Signal<br>
+## Non-resonant Signal<br>
 
 ### **GluGluToHHTo2B2VTo2L2Nu**<br>
 
